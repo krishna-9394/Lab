@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-website
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: demo-website
+  template:
+    metadata:
+      labels:
+        app: demo-website
+    spec:
+      containers:
+        - name: demo-website
+          image: krishna939472/demo:v1
+          ports:
+            - containerPort: 80
