@@ -4,7 +4,7 @@ metadata:
   name: static-service
 spec:
   selector:
-    app: demo-website
+    app: demo-frontend
   ports:
     - port: 80
       targetPort: 80
